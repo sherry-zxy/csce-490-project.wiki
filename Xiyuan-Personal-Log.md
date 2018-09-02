@@ -1,2 +1,2 @@
 ## 9/2/18
-assigned to Scheduling Webapp group; create personal log
+assigned to Scheduling Webapp group; created personal log
